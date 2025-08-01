@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Interfacer": {
+      "commandName": "Project",
+      "commandLineArgs": "\"E:\\GitHub\\shitposts\\CSX\\Example\\\""
+    }
+  }
+}
